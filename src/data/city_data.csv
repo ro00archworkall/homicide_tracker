@@ -13,10 +13,10 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 12,Las Vegas,90,13.24,81.03,arcgis,direct_live_endpoint,—,#A8D8D1
 13,Washington DC,90,12.97,79.31,arcgis,direct_live_endpoint,—,#90CACC
 14,Detroit,77,11.86,77.59,arcgis,direct_live_endpoint,—,#90CACC
-15,Louisville,73,11.37,75.86,arcgis,direct_live_endpoint,—,#90CACC
-16,Little Rock,23,11.25,74.14,scraped_event_count,scraped,SCRAPED,#90CACC
-17,Rochester,23,11.16,72.41,arcgis,direct_live_endpoint,—,#90CACC
-18,Toledo,29,11.01,70.69,html_count,direct_live_endpoint,—,#90CACC
+15,Toledo,30,11.39,75.86,html_count,direct_live_endpoint,—,#90CACC
+16,Louisville,73,11.37,74.14,arcgis,direct_live_endpoint,—,#90CACC
+17,Little Rock,23,11.25,72.41,scraped_event_count,scraped,SCRAPED,#90CACC
+18,Rochester,23,11.16,70.69,arcgis,direct_live_endpoint,—,#90CACC
 19,Philadelphia,161,10.23,68.97,carto,direct_live_endpoint,—,#78B0BF
 20,Indianapolis,90,9.99,67.24,arcgis,direct_live_endpoint,—,#78B0BF
 21,Richmond,23,9.69,65.52,html_count,direct_live_endpoint,—,#78B0BF
