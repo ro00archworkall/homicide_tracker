@@ -33,9 +33,9 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 32,Jacksonville,57,5.6,46.55,arcgis,direct_live_endpoint,—,#6191B2
 33,Denver,41,5.54,44.83,arcgis,direct_live_endpoint,—,#6191B2
 34,Nashville,33,4.58,43.1,arcgis,direct_live_endpoint,—,#6191B2
-35,Sacramento,23,4.29,41.38,arcgis,direct_live_endpoint,—,#6191B2
-36,Portland,27,4.25,39.66,incident_csv,live_delayed_modeled,as_of 2026-10-05,#4A6FA5
-37,San Francisco,35,4.24,37.93,socrata,direct_live_endpoint,—,#4A6FA5
+35,San Francisco,36,4.36,41.38,socrata,direct_live_endpoint,—,#6191B2
+36,Sacramento,23,4.29,39.66,arcgis,direct_live_endpoint,—,#4A6FA5
+37,Portland,27,4.25,37.93,incident_csv,live_delayed_modeled,as_of 2026-10-05,#4A6FA5
 38,San Antonio,64,4.13,36.21,ckan_sql,direct_live_endpoint,—,#4A6FA5
 39,Buffalo,10,3.64,34.48,socrata,direct_live_endpoint,—,#4A6FA5
 40,Orlando,12,3.59,32.76,arcgis,direct_live_endpoint,—,#4A6FA5
