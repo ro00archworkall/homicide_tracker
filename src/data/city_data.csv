@@ -9,12 +9,12 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 8,New Orleans,66,18.22,87.72,socrata,direct_live_endpoint,—,#A8D8D1
 9,Atlanta,85,16.06,85.96,arcgis,direct_live_endpoint,—,#A8D8D1
 10,Norfolk,33,14.28,84.21,socrata,direct_live_endpoint,—,#A8D8D1
-11,Chicago,381,13.95,82.46,socrata,direct_live_endpoint,—,#A8D8D1
-12,Washington DC,90,12.97,80.7,arcgis,direct_live_endpoint,—,#A8D8D1
-13,Louisville,75,11.68,78.95,arcgis,direct_live_endpoint,—,#90CACC
-14,Toledo,30,11.39,77.19,html_count,direct_live_endpoint,—,#90CACC
-15,Little Rock,23,11.25,75.44,scraped_event_count,scraped,SCRAPED,#90CACC
-16,Las Vegas,76,11.18,73.68,arcgis,direct_live_endpoint,—,#90CACC
+11,Chicago,382,13.98,82.46,socrata,direct_live_endpoint,—,#A8D8D1
+12,Las Vegas,90,13.24,80.7,arcgis,direct_live_endpoint,—,#A8D8D1
+13,Washington DC,90,12.97,78.95,arcgis,direct_live_endpoint,—,#90CACC
+14,Louisville,75,11.68,77.19,arcgis,direct_live_endpoint,—,#90CACC
+15,Toledo,30,11.39,75.44,html_count,direct_live_endpoint,—,#90CACC
+16,Little Rock,23,11.25,73.68,scraped_event_count,scraped,SCRAPED,#90CACC
 17,Rochester,23,11.16,71.93,arcgis,direct_live_endpoint,—,#90CACC
 18,Philadelphia,161,10.23,70.18,carto,direct_live_endpoint,—,#90CACC
 19,Indianapolis,91,10.1,68.42,arcgis,direct_live_endpoint,—,#78B0BF
