@@ -5,7 +5,7 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 4,Cleveland,90,24.75,94.83,arcgis,direct_live_endpoint,—,#C0E4D8
 5,Memphis,136,22.31,93.1,arcgis,direct_live_endpoint,—,#C0E4D8
 6,Birmingham,41,20.85,91.38,ckan_latest_pdf,direct_live_endpoint,—,#C0E4D8
-7,Detroit,129,19.87,89.66,arcgis,direct_live_endpoint,—,#A8D8D1
+7,Detroit,130,20.03,89.66,arcgis,direct_live_endpoint,—,#A8D8D1
 8,Baltimore,110,19.3,87.93,arcgis,direct_live_endpoint,—,#A8D8D1
 9,New Orleans,66,18.22,86.21,socrata,direct_live_endpoint,—,#A8D8D1
 10,Atlanta,85,16.06,84.48,arcgis,direct_live_endpoint,—,#A8D8D1
