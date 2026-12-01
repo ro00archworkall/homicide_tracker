@@ -39,8 +39,8 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 38,Orlando,12,3.59,32.73,arcgis,direct_live_endpoint,—,#4A6FA5
 39,Dallas,46,3.46,30.91,socrata,direct_live_endpoint,—,#4A6FA5
 40,Fort Worth,34,3.31,29.09,arcgis,direct_live_endpoint,—,#4A6FA5
-41,Austin,32,3.19,27.27,socrata,direct_live_endpoint,—,#4A6FA5
-42,Omaha,15,3.07,25.45,arcgis,direct_live_endpoint,—,#4A6FA5
+41,Omaha,16,3.27,27.27,arcgis,direct_live_endpoint,—,#4A6FA5
+42,Austin,32,3.19,25.45,socrata,direct_live_endpoint,—,#4A6FA5
 43,New York City,253,2.95,23.64,pdf,direct_live_endpoint,—,#4A6FA5
 44,Seattle,23,2.93,21.82,socrata,direct_live_endpoint,—,#4A6FA5
 45,San Diego,41,2.92,20.0,incident_csv,direct_live_endpoint,—,#4A6FA5
