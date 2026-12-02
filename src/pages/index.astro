@@ -52,8 +52,11 @@ try {
     <title>US Homicide Tracker</title>
     <style is:global>
 
+    /* iPhone Safari enlarges some text on its own when the phone is sideways (text autosizing),
+       which breaks layouts sized in exact px; this turns that off. */
     html {
       font-size: 12px;
+      -webkit-text-size-adjust: 100%; text-size-adjust: 100%;
     }
       * { margin: 0; padding: 0; box-sizing: border-box; }
 
