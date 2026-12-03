@@ -31,13 +31,13 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 30,Los Angeles,293,7.57,50.0,socrata,live_delayed_modeled,NOT MATCHING | as_of 2026-11-13,#6191B2
 31,Virginia Beach,29,6.39,48.28,arcgis,direct_live_endpoint,—,#6191B2
 32,Jacksonville,59,5.8,46.55,arcgis,direct_live_endpoint,—,#6191B2
-33,Denver,42,5.67,44.83,arcgis,direct_live_endpoint,—,#6191B2
-34,Nashville,33,4.58,43.1,arcgis,direct_live_endpoint,—,#6191B2
-35,San Francisco,36,4.36,41.38,socrata,direct_live_endpoint,—,#6191B2
-36,Sacramento,23,4.29,39.66,arcgis,direct_live_endpoint,—,#4A6FA5
-37,Portland,27,4.25,37.93,incident_csv,live_delayed_modeled,as_of 2026-10-05,#4A6FA5
-38,Orlando,14,4.19,36.21,arcgis,direct_live_endpoint,—,#4A6FA5
-39,San Antonio,64,4.13,34.48,ckan_sql,direct_live_endpoint,—,#4A6FA5
+33,Denver,41,5.54,44.83,arcgis,direct_live_endpoint,—,#6191B2
+34,Nashville,34,4.72,43.1,arcgis,direct_live_endpoint,—,#6191B2
+35,San Antonio,72,4.65,41.38,ckan_sql,direct_live_endpoint,—,#6191B2
+36,San Francisco,36,4.36,39.66,socrata,direct_live_endpoint,—,#4A6FA5
+37,Sacramento,23,4.29,37.93,arcgis,direct_live_endpoint,—,#4A6FA5
+38,Portland,27,4.25,36.21,incident_csv,live_delayed_modeled,as_of 2026-10-05,#4A6FA5
+39,Orlando,14,4.19,34.48,arcgis,direct_live_endpoint,—,#4A6FA5
 40,Buffalo,10,3.64,32.76,socrata,direct_live_endpoint,—,#4A6FA5
 41,Dallas,46,3.46,31.03,socrata,direct_live_endpoint,—,#4A6FA5
 42,Fort Worth,34,3.31,29.31,arcgis,direct_live_endpoint,—,#4A6FA5
