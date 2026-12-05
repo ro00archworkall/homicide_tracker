@@ -31,7 +31,7 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 30,Los Angeles,295,7.62,50.0,socrata,live_delayed_modeled,NOT MATCHING | as_of 2026-11-13,#6191B2
 31,Virginia Beach,29,6.39,48.28,arcgis,direct_live_endpoint,—,#6191B2
 32,Jacksonville,59,5.8,46.55,arcgis,direct_live_endpoint,—,#6191B2
-33,Denver,41,5.54,44.83,arcgis,direct_live_endpoint,—,#6191B2
+33,Denver,42,5.67,44.83,arcgis,direct_live_endpoint,—,#6191B2
 34,Nashville,34,4.72,43.1,arcgis,direct_live_endpoint,—,#6191B2
 35,San Antonio,72,4.65,41.38,ckan_sql,direct_live_endpoint,—,#6191B2
 36,San Francisco,36,4.36,39.66,socrata,direct_live_endpoint,—,#4A6FA5
