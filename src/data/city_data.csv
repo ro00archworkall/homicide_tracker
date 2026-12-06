@@ -9,19 +9,19 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 8,New Orleans,67,18.5,87.72,socrata,direct_live_endpoint,—,#A8D8D1
 9,Atlanta,86,16.25,85.96,arcgis,direct_live_endpoint,—,#A8D8D1
 10,Norfolk,33,14.28,84.21,socrata,direct_live_endpoint,—,#A8D8D1
-11,Chicago,388,14.2,82.46,socrata,direct_live_endpoint,—,#A8D8D1
-12,Las Vegas,90,13.24,80.7,arcgis,direct_live_endpoint,—,#A8D8D1
-13,Washington DC,90,12.97,78.95,arcgis,direct_live_endpoint,—,#90CACC
-14,Louisville,75,11.68,77.19,arcgis,direct_live_endpoint,—,#90CACC
-15,Toledo,30,11.39,75.44,html_count,direct_live_endpoint,—,#90CACC
-16,Little Rock,23,11.25,73.68,scraped_event_count,scraped,SCRAPED,#90CACC
-17,Rochester,23,11.16,71.93,arcgis,direct_live_endpoint,—,#90CACC
-18,Philadelphia,164,10.42,70.18,carto,direct_live_endpoint,—,#90CACC
-19,Indianapolis,92,10.21,68.42,arcgis,direct_live_endpoint,—,#78B0BF
-20,Richmond,23,9.69,66.67,html_count,direct_live_endpoint,—,#78B0BF
-21,Albuquerque,53,9.52,64.91,html_regex,direct_live_endpoint,—,#78B0BF
-22,Colorado Springs,46,9.3,63.16,socrata,direct_live_endpoint,—,#78B0BF
-23,Minneapolis,38,8.83,61.4,arcgis,direct_live_endpoint,—,#78B0BF
+11,Las Vegas,90,13.24,82.46,arcgis,direct_live_endpoint,—,#A8D8D1
+12,Washington DC,90,12.97,80.7,arcgis,direct_live_endpoint,—,#A8D8D1
+13,Louisville,75,11.68,78.95,arcgis,direct_live_endpoint,—,#90CACC
+14,Toledo,30,11.39,77.19,html_count,direct_live_endpoint,—,#90CACC
+15,Little Rock,23,11.25,75.44,scraped_event_count,scraped,SCRAPED,#90CACC
+16,Rochester,23,11.16,73.68,arcgis,direct_live_endpoint,—,#90CACC
+17,Philadelphia,164,10.42,71.93,carto,direct_live_endpoint,—,#90CACC
+18,Indianapolis,92,10.21,70.18,arcgis,direct_live_endpoint,—,#90CACC
+19,Richmond,23,9.69,68.42,html_count,direct_live_endpoint,—,#78B0BF
+20,Albuquerque,53,9.52,66.67,html_regex,direct_live_endpoint,—,#78B0BF
+21,Colorado Springs,46,9.3,64.91,socrata,direct_live_endpoint,—,#78B0BF
+22,Minneapolis,38,8.83,63.16,arcgis,direct_live_endpoint,—,#78B0BF
+23,Pittsburgh,27,8.78,61.4,ckan_sql,direct_live_endpoint,—,#78B0BF
 24,Oakland,37,8.39,59.65,socrata,direct_live_endpoint,—,#6191B2
 25,Columbus,78,8.31,57.89,html_count,direct_live_endpoint,—,#6191B2
 26,Charlotte,80,8.29,56.14,arcgis,direct_live_endpoint,—,#6191B2
