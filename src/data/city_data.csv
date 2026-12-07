@@ -16,7 +16,7 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 15,Little Rock,23,11.25,75.44,scraped_event_count,scraped,SCRAPED,#90CACC
 16,Rochester,23,11.16,73.68,arcgis,direct_live_endpoint,—,#90CACC
 17,Philadelphia,164,10.42,71.93,carto,direct_live_endpoint,—,#90CACC
-18,Indianapolis,92,10.21,70.18,arcgis,direct_live_endpoint,—,#90CACC
+18,Indianapolis,93,10.32,70.18,arcgis,direct_live_endpoint,—,#90CACC
 19,Richmond,23,9.69,68.42,html_count,direct_live_endpoint,—,#78B0BF
 20,Albuquerque,53,9.52,66.67,html_regex,direct_live_endpoint,—,#78B0BF
 21,Colorado Springs,46,9.3,64.91,socrata,direct_live_endpoint,—,#78B0BF
