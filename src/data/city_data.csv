@@ -22,11 +22,11 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 21,Richmond,23,9.69,65.52,html_count,direct_live_endpoint,—,#78B0BF
 22,Albuquerque,53,9.52,63.79,html_regex,direct_live_endpoint,—,#78B0BF
 23,Colorado Springs,46,9.3,62.07,socrata,direct_live_endpoint,—,#78B0BF
-24,Minneapolis,38,8.83,60.34,arcgis,direct_live_endpoint,—,#78B0BF
-25,Pittsburgh,27,8.78,58.62,ckan_sql,direct_live_endpoint,—,#6191B2
-26,Columbus,79,8.42,56.9,html_count,direct_live_endpoint,—,#6191B2
-27,Charlotte,81,8.4,55.17,arcgis,direct_live_endpoint,—,#6191B2
-28,Oakland,37,8.39,53.45,socrata,direct_live_endpoint,—,#6191B2
+24,Oakland,39,8.85,60.34,socrata,direct_live_endpoint,—,#78B0BF
+25,Minneapolis,38,8.83,58.62,arcgis,direct_live_endpoint,—,#6191B2
+26,Pittsburgh,27,8.78,56.9,ckan_sql,direct_live_endpoint,—,#6191B2
+27,Columbus,79,8.42,55.17,html_count,direct_live_endpoint,—,#6191B2
+28,Charlotte,81,8.4,53.45,arcgis,direct_live_endpoint,—,#6191B2
 29,Tallahassee,16,7.81,51.72,arcgis,direct_live_endpoint,CAD_TOPS,#6191B2
 30,Los Angeles,297,7.68,50.0,socrata,live_delayed_modeled,NOT MATCHING | as_of 2026-11-13,#6191B2
 31,Virginia Beach,29,6.39,48.28,arcgis,direct_live_endpoint,—,#6191B2
