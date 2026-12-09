@@ -16,7 +16,7 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 15,Louisville,75,11.68,75.0,arcgis,direct_live_endpoint,—,#90CACC
 16,Toledo,30,11.39,73.21,html_count,direct_live_endpoint,—,#90CACC
 17,Little Rock,23,11.25,71.43,scraped_event_count,scraped,SCRAPED,#90CACC
-18,Philadelphia,164,10.42,69.64,carto,direct_live_endpoint,—,#78B0BF
+18,Philadelphia,165,10.48,69.64,carto,direct_live_endpoint,—,#78B0BF
 19,Richmond,23,9.69,67.86,html_count,direct_live_endpoint,—,#78B0BF
 20,Albuquerque,53,9.52,66.07,html_regex,direct_live_endpoint,—,#78B0BF
 21,Colorado Springs,46,9.3,64.29,socrata,direct_live_endpoint,—,#78B0BF
