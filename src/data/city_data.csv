@@ -19,8 +19,8 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 18,Rochester,23,11.16,70.18,arcgis,direct_live_endpoint,—,#90CACC
 19,Philadelphia,167,10.61,68.42,carto,direct_live_endpoint,—,#78B0BF
 20,Indianapolis,94,10.43,66.67,arcgis,direct_live_endpoint,—,#78B0BF
-21,Richmond,23,9.69,64.91,html_count,direct_live_endpoint,—,#78B0BF
-22,Albuquerque,53,9.52,63.16,html_regex,direct_live_endpoint,—,#78B0BF
+21,Albuquerque,54,9.7,64.91,html_regex,direct_live_endpoint,—,#78B0BF
+22,Richmond,23,9.69,63.16,html_count,direct_live_endpoint,—,#78B0BF
 23,Colorado Springs,46,9.3,61.4,socrata,direct_live_endpoint,—,#78B0BF
 24,Minneapolis,39,9.06,59.65,arcgis,direct_live_endpoint,—,#6191B2
 25,Oakland,39,8.85,57.89,socrata,direct_live_endpoint,—,#6191B2
