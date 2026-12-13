@@ -3,7 +3,7 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 2,Baton Rouge,76,34.11,98.25,socrata,direct_live_endpoint,—,#C0E4D8
 3,Kansas City,163,31.27,96.49,socrata,direct_live_endpoint,—,#C0E4D8
 4,Cleveland,92,25.3,94.74,arcgis,direct_live_endpoint,—,#C0E4D8
-5,Memphis,140,22.96,92.98,arcgis,direct_live_endpoint,—,#C0E4D8
+5,Memphis,141,23.13,92.98,arcgis,direct_live_endpoint,—,#C0E4D8
 6,Birmingham,41,20.85,91.23,ckan_latest_pdf,direct_live_endpoint,—,#C0E4D8
 7,Detroit,135,20.8,89.47,arcgis,direct_live_endpoint,—,#A8D8D1
 8,Baltimore,115,20.18,87.72,arcgis,direct_live_endpoint,—,#A8D8D1
