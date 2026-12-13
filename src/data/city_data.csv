@@ -4,12 +4,12 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 3,Kansas City,163,31.27,96.49,socrata,direct_live_endpoint,—,#C0E4D8
 4,Cleveland,92,25.3,94.74,arcgis,direct_live_endpoint,—,#C0E4D8
 5,Memphis,141,23.13,92.98,arcgis,direct_live_endpoint,—,#C0E4D8
-6,Birmingham,41,20.85,91.23,ckan_latest_pdf,direct_live_endpoint,—,#C0E4D8
-7,Detroit,135,20.8,89.47,arcgis,direct_live_endpoint,—,#A8D8D1
+6,Detroit,137,21.11,91.23,arcgis,direct_live_endpoint,—,#C0E4D8
+7,Birmingham,41,20.85,89.47,ckan_latest_pdf,direct_live_endpoint,—,#A8D8D1
 8,Baltimore,115,20.18,87.72,arcgis,direct_live_endpoint,—,#A8D8D1
 9,New Orleans,68,18.78,85.96,socrata,direct_live_endpoint,—,#A8D8D1
 10,Atlanta,86,16.25,84.21,arcgis,direct_live_endpoint,—,#A8D8D1
-11,Chicago,390,14.28,80.7,socrata,direct_live_endpoint,—,#A8D8D1
+11,Chicago,392,14.35,82.46,socrata,direct_live_endpoint,—,#A8D8D1
 12,Norfolk,33,14.28,80.7,socrata,direct_live_endpoint,—,#A8D8D1
 13,Las Vegas,93,13.68,78.95,arcgis,direct_live_endpoint,—,#90CACC
 14,Washington DC,90,12.97,77.19,arcgis,direct_live_endpoint,—,#90CACC
