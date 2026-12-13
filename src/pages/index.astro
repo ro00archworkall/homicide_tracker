@@ -655,13 +655,25 @@ try {
       const W = 2082;
       let lastOuterWidth = window.outerWidth;
 
+      // clientWidth excludes the scrollbar, so the canvas never overflows it.
       function fit() {
-        stage.style.zoom = window.innerWidth / W;
+        stage.style.zoom = document.documentElement.clientWidth / W;
       }
 
+      // Safari can run this before a new tab has its final width, then fire
+      // `resize` with outerWidth unchanged, which the zoom gate below ignored;
+      // the page stayed mis-fit until a reload. So until 1 s after load, every
+      // resize re-fits (no one has zoomed yet); after that the gate applies.
+      let settled = false;
       fit();
+      window.addEventListener('load', () => {
+        fit();
+        setTimeout(() => { fit(); settled = true; }, 1000);
+      });
+      window.addEventListener('pageshow', fit); // back/forward cache restore
 
       window.addEventListener('resize', () => {
+        if (!settled) { lastOuterWidth = window.outerWidth; fit(); return; }
         if (window.outerWidth === lastOuterWidth) return; // page zoom, not a resize
         lastOuterWidth = window.outerWidth;
         fit();
