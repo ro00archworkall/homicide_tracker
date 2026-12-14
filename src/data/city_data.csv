@@ -9,8 +9,8 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 8,Baltimore,115,20.18,87.72,arcgis,direct_live_endpoint,—,#A8D8D1
 9,New Orleans,68,18.78,85.96,socrata,direct_live_endpoint,—,#A8D8D1
 10,Atlanta,86,16.25,84.21,arcgis,direct_live_endpoint,—,#A8D8D1
-11,Chicago,394,14.42,82.46,socrata,direct_live_endpoint,—,#A8D8D1
-12,Norfolk,33,14.28,80.7,socrata,direct_live_endpoint,—,#A8D8D1
+11,Norfolk,35,15.15,82.46,socrata,direct_live_endpoint,—,#A8D8D1
+12,Chicago,394,14.42,80.7,socrata,direct_live_endpoint,—,#A8D8D1
 13,Las Vegas,93,13.68,78.95,arcgis,direct_live_endpoint,—,#90CACC
 14,Washington DC,90,12.97,77.19,arcgis,direct_live_endpoint,—,#90CACC
 15,Louisville,76,11.84,75.44,arcgis,direct_live_endpoint,—,#90CACC
@@ -37,8 +37,8 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 36,San Francisco,37,4.48,38.6,socrata,direct_live_endpoint,—,#4A6FA5
 37,Sacramento,23,4.29,36.84,arcgis,direct_live_endpoint,—,#4A6FA5
 38,Portland,27,4.25,35.09,incident_csv,live_delayed_modeled,as_of 2026-10-05,#4A6FA5
-39,Buffalo,10,3.64,33.33,socrata,direct_live_endpoint,—,#4A6FA5
-40,Dallas,48,3.61,31.58,socrata,direct_live_endpoint,—,#4A6FA5
+39,Dallas,49,3.69,33.33,socrata,direct_live_endpoint,—,#4A6FA5
+40,Buffalo,10,3.64,31.58,socrata,direct_live_endpoint,—,#4A6FA5
 41,Boston,24,3.57,29.82,ckan_sql,direct_live_endpoint,—,#4A6FA5
 42,Fort Worth,36,3.5,28.07,arcgis,direct_live_endpoint,—,#4A6FA5
 43,Austin,32,3.19,26.32,socrata,direct_live_endpoint,—,#4A6FA5
@@ -54,9 +54,9 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 53,Boise,3,1.26,8.77,arcgis,direct_live_endpoint,—,#4A6FA5
 54,St. Paul,2,0.65,7.02,arcgis,direct_live_endpoint,—,#4A6FA5
 55,Tampa,2,0.48,5.26,arcgis,direct_live_endpoint,—,#4A6FA5
-56,Houston,0,0.0,0.0,incident_csv,live_delayed_modeled,NOT MATCHING,#4A6FA5
-57,Greensboro,0,0.0,0.0,arcgis,direct_live_endpoint,—,#4A6FA5
-58,Lincoln,0,0.0,0.0,pdf,direct_live_endpoint,—,#4A6FA5
+56,Greensboro,0,0.0,0.0,arcgis,direct_live_endpoint,—,#4A6FA5
+57,Lincoln,0,0.0,0.0,pdf,direct_live_endpoint,—,#4A6FA5
+58,Houston,0,0.0,0.0,incident_csv,live_delayed_modeled,NOT MATCHING,#4A6FA5
 N/A,Phoenix,N/A,N/A,N/A,NOT_WIRED,NOT_WIRED,NOT_WIRED,N/A
 N/A,San Jose,N/A,N/A,N/A,NOT_WIRED,NOT_WIRED,NOT_WIRED,N/A
 N/A,Oklahoma City,N/A,N/A,N/A,NOT_WIRED,NOT_WIRED,NOT_WIRED,N/A
