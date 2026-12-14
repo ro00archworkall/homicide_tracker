@@ -27,7 +27,7 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 26,Pittsburgh,27,8.78,56.14,ckan_sql,direct_live_endpoint,—,#6191B2
 27,Columbus,81,8.63,54.39,html_count,direct_live_endpoint,—,#6191B2
 28,Charlotte,82,8.5,52.63,arcgis,direct_live_endpoint,—,#6191B2
-29,Tallahassee,16,7.81,50.88,arcgis,direct_live_endpoint,CAD_TOPS,#6191B2
+29,Tallahassee,17,8.3,50.88,arcgis,direct_live_endpoint,CAD_TOPS,#6191B2
 30,Los Angeles,297,7.68,49.12,socrata,live_delayed_modeled,NOT MATCHING | as_of 2026-11-25,#6191B2
 31,Virginia Beach,29,6.39,47.37,arcgis,direct_live_endpoint,—,#6191B2
 32,Denver,43,5.81,45.61,arcgis,direct_live_endpoint,—,#6191B2
