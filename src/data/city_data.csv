@@ -1,6 +1,6 @@
 rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 1,St. Louis,107,38.47,100.0,pdf,direct_live_endpoint,—,#C0E4D8
-2,Baton Rouge,75,33.66,98.28,socrata,direct_live_endpoint,—,#C0E4D8
+2,Baton Rouge,76,34.11,98.28,socrata,direct_live_endpoint,—,#C0E4D8
 3,Kansas City,163,31.27,96.55,socrata,direct_live_endpoint,—,#C0E4D8
 4,Cleveland,92,25.3,94.83,arcgis,direct_live_endpoint,—,#C0E4D8
 5,Memphis,143,23.46,93.1,arcgis,direct_live_endpoint,—,#C0E4D8
