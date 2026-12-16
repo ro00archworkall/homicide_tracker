@@ -27,7 +27,7 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 26,Oakland,38,8.62,56.14,socrata,direct_live_endpoint,—,#6191B2
 27,Charlotte,82,8.5,54.39,arcgis,direct_live_endpoint,—,#6191B2
 28,Tallahassee,17,8.3,52.63,arcgis,direct_live_endpoint,CAD_TOPS,#6191B2
-29,Los Angeles,299,7.73,50.88,socrata,live_delayed_modeled,NOT MATCHING | as_of 2026-11-25,#6191B2
+29,Los Angeles,300,7.75,50.88,socrata,live_delayed_modeled,NOT MATCHING | as_of 2026-11-25,#6191B2
 30,Virginia Beach,29,6.39,49.12,arcgis,direct_live_endpoint,—,#6191B2
 31,Denver,43,5.81,47.37,arcgis,direct_live_endpoint,—,#6191B2
 32,Jacksonville,59,5.8,45.61,arcgis,direct_live_endpoint,—,#6191B2
