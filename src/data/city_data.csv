@@ -18,35 +18,35 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 17,Indianapolis,96,10.65,71.43,arcgis,direct_live_endpoint,—,#90CACC
 18,Albuquerque,54,9.7,69.64,html_regex,direct_live_endpoint,—,#78B0BF
 19,Richmond,23,9.69,67.86,html_count,direct_live_endpoint,—,#78B0BF
-20,Detroit,62,9.55,66.07,arcgis,direct_live_endpoint,—,#78B0BF
-21,Colorado Springs,46,9.3,64.29,socrata,direct_live_endpoint,—,#78B0BF
-22,Columbus,83,8.84,62.5,html_count,direct_live_endpoint,—,#78B0BF
-23,Minneapolis,38,8.83,60.71,arcgis,direct_live_endpoint,—,#78B0BF
-24,Pittsburgh,27,8.78,58.93,ckan_sql,direct_live_endpoint,—,#6191B2
-25,Oakland,38,8.62,57.14,socrata,direct_live_endpoint,—,#6191B2
-26,Charlotte,82,8.5,55.36,arcgis,direct_live_endpoint,—,#6191B2
-27,Tallahassee,17,8.3,53.57,arcgis,direct_live_endpoint,CAD_TOPS,#6191B2
-28,Los Angeles,303,7.83,51.79,socrata,live_delayed_modeled,NOT MATCHING | as_of 2026-11-25,#6191B2
-29,Virginia Beach,30,6.61,50.0,arcgis,direct_live_endpoint,—,#6191B2
-30,Denver,43,5.81,48.21,arcgis,direct_live_endpoint,—,#6191B2
-31,Jacksonville,59,5.8,46.43,arcgis,direct_live_endpoint,—,#6191B2
-32,Nashville,38,5.27,44.64,arcgis,direct_live_endpoint,—,#6191B2
-33,Orlando,17,5.09,42.86,arcgis,direct_live_endpoint,—,#6191B2
-34,Portland,30,4.72,41.07,incident_csv,live_delayed_modeled,as_of 2026-11-29,#6191B2
-35,San Antonio,72,4.65,39.29,ckan_sql,direct_live_endpoint,—,#4A6FA5
-36,San Francisco,37,4.48,37.5,socrata,direct_live_endpoint,—,#4A6FA5
-37,Sacramento,24,4.47,35.71,arcgis,direct_live_endpoint,—,#4A6FA5
-38,Dallas,50,3.76,33.93,socrata,direct_live_endpoint,—,#4A6FA5
-39,Buffalo,10,3.64,32.14,socrata,direct_live_endpoint,—,#4A6FA5
-40,Boston,24,3.57,30.36,ckan_sql,direct_live_endpoint,—,#4A6FA5
-41,Fort Worth,36,3.5,28.57,arcgis,direct_live_endpoint,—,#4A6FA5
-42,Austin,33,3.29,26.79,socrata,direct_live_endpoint,—,#4A6FA5
-43,New York City,266,3.1,23.21,pdf,direct_live_endpoint,—,#4A6FA5
-44,Riverside,10,3.1,23.21,arcgis,direct_live_endpoint,—,#4A6FA5
-45,Omaha,15,3.07,21.43,arcgis,direct_live_endpoint,—,#4A6FA5
-46,San Diego,43,3.06,19.64,incident_csv,direct_live_endpoint,—,#4A6FA5
-47,Seattle,23,2.93,17.86,socrata,direct_live_endpoint,—,#4A6FA5
-48,Newark,9,2.78,16.07,tableau_csv,direct_live_endpoint,—,#4A6FA5
+20,Colorado Springs,46,9.3,66.07,socrata,direct_live_endpoint,—,#78B0BF
+21,Columbus,83,8.84,64.29,html_count,direct_live_endpoint,—,#78B0BF
+22,Minneapolis,38,8.83,62.5,arcgis,direct_live_endpoint,—,#78B0BF
+23,Pittsburgh,27,8.78,60.71,ckan_sql,direct_live_endpoint,—,#78B0BF
+24,Oakland,38,8.62,58.93,socrata,direct_live_endpoint,—,#6191B2
+25,Charlotte,82,8.5,57.14,arcgis,direct_live_endpoint,—,#6191B2
+26,Tallahassee,17,8.3,55.36,arcgis,direct_live_endpoint,CAD_TOPS,#6191B2
+27,Los Angeles,303,7.83,53.57,socrata,live_delayed_modeled,NOT MATCHING | as_of 2026-11-25,#6191B2
+28,Virginia Beach,30,6.61,51.79,arcgis,direct_live_endpoint,—,#6191B2
+29,Denver,43,5.81,50.0,arcgis,direct_live_endpoint,—,#6191B2
+30,Jacksonville,59,5.8,48.21,arcgis,direct_live_endpoint,—,#6191B2
+31,Nashville,38,5.27,46.43,arcgis,direct_live_endpoint,—,#6191B2
+32,Orlando,17,5.09,44.64,arcgis,direct_live_endpoint,—,#6191B2
+33,Portland,30,4.72,42.86,incident_csv,live_delayed_modeled,as_of 2026-11-29,#6191B2
+34,San Antonio,72,4.65,41.07,ckan_sql,direct_live_endpoint,—,#6191B2
+35,San Francisco,37,4.48,39.29,socrata,direct_live_endpoint,—,#4A6FA5
+36,Sacramento,24,4.47,37.5,arcgis,direct_live_endpoint,—,#4A6FA5
+37,Dallas,50,3.76,35.71,socrata,direct_live_endpoint,—,#4A6FA5
+38,Buffalo,10,3.64,33.93,socrata,direct_live_endpoint,—,#4A6FA5
+39,Boston,24,3.57,32.14,ckan_sql,direct_live_endpoint,—,#4A6FA5
+40,Fort Worth,36,3.5,30.36,arcgis,direct_live_endpoint,—,#4A6FA5
+41,Austin,33,3.29,28.57,socrata,direct_live_endpoint,—,#4A6FA5
+42,New York City,266,3.1,25.0,pdf,direct_live_endpoint,—,#4A6FA5
+43,Riverside,10,3.1,25.0,arcgis,direct_live_endpoint,—,#4A6FA5
+44,Omaha,15,3.07,23.21,arcgis,direct_live_endpoint,—,#4A6FA5
+45,San Diego,43,3.06,21.43,incident_csv,direct_live_endpoint,—,#4A6FA5
+46,Seattle,23,2.93,19.64,socrata,direct_live_endpoint,—,#4A6FA5
+47,Newark,9,2.78,17.86,tableau_csv,direct_live_endpoint,—,#4A6FA5
+48,Detroit,16,2.46,16.07,arcgis,direct_live_endpoint,—,#4A6FA5
 49,Raleigh,12,2.37,14.29,arcgis,direct_live_endpoint,—,#4A6FA5
 50,Salt Lake City,5,2.29,12.5,arcgis,direct_live_endpoint,—,#4A6FA5
 51,Honolulu,5,1.46,10.71,socrata,direct_live_endpoint,—,#4A6FA5
