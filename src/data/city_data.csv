@@ -7,16 +7,16 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 6,Detroit,140,21.57,91.07,arcgis,direct_live_endpoint,—,#C0E4D8
 7,Baltimore,115,20.18,89.29,arcgis,direct_live_endpoint,—,#A8D8D1
 8,New Orleans,69,19.05,87.5,socrata,direct_live_endpoint,—,#A8D8D1
-9,Norfolk,35,15.15,85.71,socrata,direct_live_endpoint,—,#A8D8D1
-10,Chicago,401,14.68,83.93,socrata,direct_live_endpoint,—,#A8D8D1
-11,Las Vegas,93,13.68,82.14,arcgis,direct_live_endpoint,—,#A8D8D1
-12,Washington DC,91,13.12,80.36,arcgis,direct_live_endpoint,—,#A8D8D1
-13,Louisville,76,11.84,78.57,arcgis,direct_live_endpoint,—,#90CACC
-14,Toledo,31,11.77,76.79,html_count,direct_live_endpoint,—,#90CACC
-15,Little Rock,23,11.25,75.0,scraped_event_count,scraped,SCRAPED,#90CACC
-16,Philadelphia,171,10.86,73.21,carto,direct_live_endpoint,—,#90CACC
-17,Indianapolis,96,10.65,71.43,arcgis,direct_live_endpoint,—,#90CACC
-18,Atlanta,53,10.02,69.64,arcgis,direct_live_endpoint,—,#78B0BF
+9,Atlanta,86,16.25,85.71,arcgis,direct_live_endpoint,—,#A8D8D1
+10,Norfolk,35,15.15,83.93,socrata,direct_live_endpoint,—,#A8D8D1
+11,Chicago,401,14.68,82.14,socrata,direct_live_endpoint,—,#A8D8D1
+12,Las Vegas,93,13.68,80.36,arcgis,direct_live_endpoint,—,#A8D8D1
+13,Washington DC,91,13.12,78.57,arcgis,direct_live_endpoint,—,#90CACC
+14,Louisville,76,11.84,76.79,arcgis,direct_live_endpoint,—,#90CACC
+15,Toledo,31,11.77,75.0,html_count,direct_live_endpoint,—,#90CACC
+16,Little Rock,23,11.25,73.21,scraped_event_count,scraped,SCRAPED,#90CACC
+17,Philadelphia,171,10.86,71.43,carto,direct_live_endpoint,—,#90CACC
+18,Indianapolis,96,10.65,69.64,arcgis,direct_live_endpoint,—,#78B0BF
 19,Albuquerque,54,9.7,67.86,html_regex,direct_live_endpoint,—,#78B0BF
 20,Richmond,23,9.69,66.07,html_count,direct_live_endpoint,—,#78B0BF
 21,Colorado Springs,46,9.3,64.29,socrata,direct_live_endpoint,—,#78B0BF
