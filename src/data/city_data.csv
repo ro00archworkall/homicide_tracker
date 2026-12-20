@@ -29,8 +29,8 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 28,Sacramento,24,4.47,35.71,arcgis,direct_live_endpoint,—,#4A6FA5
 29,Boston,24,3.57,33.33,ckan_sql,direct_live_endpoint,—,#4A6FA5
 30,Fort Worth,36,3.5,30.95,arcgis,direct_live_endpoint,—,#4A6FA5
-31,Riverside,10,3.1,26.19,arcgis,direct_live_endpoint,—,#4A6FA5
-32,New York City,266,3.1,26.19,pdf,direct_live_endpoint,—,#4A6FA5
+31,New York City,266,3.1,26.19,pdf,direct_live_endpoint,—,#4A6FA5
+32,Riverside,10,3.1,26.19,arcgis,direct_live_endpoint,—,#4A6FA5
 33,Omaha,15,3.07,23.81,arcgis,direct_live_endpoint,—,#4A6FA5
 34,San Diego,43,3.06,21.43,incident_csv,direct_live_endpoint,—,#4A6FA5
 35,Newark,9,2.78,19.05,tableau_csv,direct_live_endpoint,—,#4A6FA5
