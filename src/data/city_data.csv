@@ -41,8 +41,8 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 40,Buffalo,10,3.64,30.36,socrata,direct_live_endpoint,—,#4A6FA5
 41,Boston,24,3.57,28.57,ckan_sql,direct_live_endpoint,—,#4A6FA5
 42,Austin,33,3.29,26.79,socrata,direct_live_endpoint,—,#4A6FA5
-43,Riverside,10,3.1,23.21,arcgis,direct_live_endpoint,—,#4A6FA5
-44,New York City,266,3.1,23.21,pdf,direct_live_endpoint,—,#4A6FA5
+43,New York City,266,3.1,23.21,pdf,direct_live_endpoint,—,#4A6FA5
+44,Riverside,10,3.1,23.21,arcgis,direct_live_endpoint,—,#4A6FA5
 45,Omaha,15,3.07,21.43,arcgis,direct_live_endpoint,—,#4A6FA5
 46,San Diego,43,3.06,19.64,incident_csv,direct_live_endpoint,—,#4A6FA5
 47,Seattle,23,2.93,17.86,socrata,direct_live_endpoint,—,#4A6FA5
