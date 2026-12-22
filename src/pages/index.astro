@@ -309,7 +309,7 @@ try {
             top: 0.8rem;
             left: 1.2rem;
             color: #5aa9e6;
-            font-size: 12px;
+            font-size: 18px;
             font-family: 'Courier New', Courier, monospace;
             letter-spacing: 0.05em;
             z-index: 50;
@@ -365,51 +365,87 @@ try {
       // ── Sidebar scroll ────────────────────────────────────────────────────
       const sidebar  = document.getElementById('sidebar-scroll');
       const content  = document.getElementById('sidebar-content');
-      const LINE_H   = 1.4 * 20;
-      const totalH   = content.querySelectorAll('.sidebar-row').length * LINE_H;
+      const ROWS     = content.querySelectorAll('.sidebar-row').length;
 
-      const clone = content.cloneNode(true);
-      clone.id = 'sidebar-content-clone';
-      sidebar.appendChild(clone);
+      // The list is in the box 5 times, one copy under another, and rests in the middle copy.
+      // Every copy looks the same, so moving the box by exactly one list height changes nothing
+      // on screen. That is how the list loops: it is put back in the middle copy while it is
+      // standing still, never in the middle of a movement (which is what showed as a jump).
+      const COPIES = 5, MID = 2;
+      for (let i = 1; i < COPIES; i++) {
+        const copy = content.cloneNode(true);
+        copy.id = `sidebar-content-clone-${i}`;
+        sidebar.appendChild(copy);
+      }
 
-      let currentScroll = 0;
-      let isScrolling   = false;
-      let scrollTimeout;
+      // Heights are measured from the page, not assumed (a row is not exactly its line height).
+      const listH = () => sidebar.children[1].offsetTop - sidebar.children[0].offsetTop;   // one copy
+      const rowH  = () => listH() / ROWS;
+      const base  = () => MID * listH();                                                   // top of the middle copy
+
+      // Put the box back in the middle copy, at the same picture.
+      function recenter() {
+        const H = listH();
+        const into = (((sidebar.scrollTop - base()) % H) + H) % H;   // how far into a copy we are
+        const target = base() + into;
+        if (Math.abs(target - sidebar.scrollTop) > 0.5) sidebar.scrollTop = target;
+      }
+
+      // The list scrolls by itself, one row every 2 seconds. When the user scrolls it (wheel,
+      // trackpad or finger) the list follows them freely; 3 seconds after they stop, it lines
+      // up on the nearest row and carries on by itself from there.
+      let userScrolling = false;   // true from the user's first touch until auto-scroll resumes
+      let scrollTimeout;           // the 3 second wait before auto-scroll resumes
+      let idleTimeout;             // the short wait that tells us a user's movement has ended
       let autoInterval;
 
-      function jumpToRow(steps, auto = false) {
-        if (isScrolling && !auto) return;
-        isScrolling = true;
-        currentScroll += steps * LINE_H;
-        if (currentScroll >= totalH) {
-          sidebar.scrollTo({ top: 0, behavior: 'instant' });
-          currentScroll = 0;
-          setTimeout(() => { isScrolling = false; }, 50);
-          return;
-        }
-        if (currentScroll < 0) {
-          currentScroll = totalH - LINE_H;
-          sidebar.scrollTo({ top: currentScroll, behavior: 'instant' });
-          setTimeout(() => { isScrolling = false; }, 50);
-          return;
-        }
-        sidebar.scrollTo({ top: currentScroll, behavior: 'smooth' });
-        setTimeout(() => { isScrolling = false; }, 1500);
+      // The row the box is on, counted from the top of the middle copy.
+      const currentRow = () => Math.round((sidebar.scrollTop - base()) / rowH());
+
+      // One automatic step: down a row. (The last step ends on the first row of the next copy;
+      // recenter() then moves it, unseen, to the first row of the middle copy.)
+      function autoStep() {
+        recenter();
+        sidebar.scrollTo({ top: base() + (currentRow() + 1) * rowH(), behavior: 'smooth' });
       }
 
       function startAutoScroll() {
         clearInterval(autoInterval);
-        autoInterval = setInterval(() => jumpToRow(1, true), 2000);
+        autoInterval = setInterval(autoStep, 2000);
       }
 
-      sidebar.addEventListener('wheel', (e) => {
-        e.preventDefault();
-        jumpToRow(e.deltaY > 0 ? 1 : -1);
+      // The user took over: stop the automatic steps and (re)start the 3 second wait.
+      function userScrolled() {
+        userScrolling = true;
         clearInterval(autoInterval);
         clearTimeout(scrollTimeout);
-        scrollTimeout = setTimeout(startAutoScroll, 3000);
-      }, { passive: false });
+        scrollTimeout = setTimeout(resumeAutoScroll, 3000);
+      }
 
+      // The user stopped: settle on the nearest row and continue from it.
+      function resumeAutoScroll() {
+        userScrolling = false;
+        recenter();
+        sidebar.scrollTo({ top: base() + currentRow() * rowH(), behavior: 'smooth' });
+        startAutoScroll();
+      }
+
+      sidebar.addEventListener('wheel',      userScrolled, { passive: true });
+      sidebar.addEventListener('touchstart', userScrolled, { passive: true });
+      sidebar.addEventListener('touchmove',  userScrolled, { passive: true });
+
+      // While the user scrolls: once the list has stood still for a moment, put it back in the
+      // middle copy. Two full lists of room lie above and below, so the ends are out of reach
+      // in one movement; if one is reached anyway, recenter at once.
+      sidebar.addEventListener('scroll', () => {
+        if (!userScrolling) return;
+        clearTimeout(idleTimeout);
+        idleTimeout = setTimeout(recenter, 150);
+        const end = sidebar.scrollHeight - sidebar.clientHeight;
+        if (sidebar.scrollTop <= 0 || sidebar.scrollTop >= end - 1) recenter();
+      });
+
+      sidebar.scrollTop = base();   // start at the top of the middle copy
       startAutoScroll();
 
       // ── Grid ──────────────────────────────────────────────────────────────
