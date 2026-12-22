@@ -27,7 +27,7 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 26,Tallahassee,17,8.3,54.55,arcgis,direct_live_endpoint,CAD_TOPS,#6191B2
 27,Los Angeles,305,7.88,52.73,socrata,live_delayed_modeled,NOT MATCHING | as_of 2026-11-25,#6191B2
 28,Virginia Beach,30,6.61,50.91,arcgis,direct_live_endpoint,—,#6191B2
-29,Jacksonville,61,5.99,49.09,arcgis,direct_live_endpoint,—,#6191B2
+29,Jacksonville,62,6.09,49.09,arcgis,direct_live_endpoint,—,#6191B2
 30,Denver,43,5.81,47.27,arcgis,direct_live_endpoint,—,#6191B2
 31,Nashville,38,5.27,45.45,arcgis,direct_live_endpoint,—,#6191B2
 32,Orlando,17,5.09,43.64,arcgis,direct_live_endpoint,—,#6191B2
