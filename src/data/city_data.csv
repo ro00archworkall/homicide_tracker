@@ -26,7 +26,7 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 25,Oakland,38,8.62,57.14,socrata,direct_live_endpoint,—,#6191B2
 26,Charlotte,82,8.5,55.36,arcgis,direct_live_endpoint,—,#6191B2
 27,Tallahassee,17,8.3,53.57,arcgis,direct_live_endpoint,CAD_TOPS,#6191B2
-28,Los Angeles,304,7.86,51.79,socrata,live_delayed_modeled,NOT MATCHING | as_of 2026-11-25,#6191B2
+28,Los Angeles,305,7.88,51.79,socrata,live_delayed_modeled,NOT MATCHING | as_of 2026-11-25,#6191B2
 29,Virginia Beach,30,6.61,50.0,arcgis,direct_live_endpoint,—,#6191B2
 30,Jacksonville,61,5.99,48.21,arcgis,direct_live_endpoint,—,#6191B2
 31,Denver,43,5.81,46.43,arcgis,direct_live_endpoint,—,#6191B2
@@ -54,8 +54,8 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 53,St. Paul,2,0.65,7.14,arcgis,direct_live_endpoint,—,#4A6FA5
 54,Tampa,1,0.24,5.36,arcgis,direct_live_endpoint,—,#4A6FA5
 55,Greensboro,0,0.0,0.0,arcgis,direct_live_endpoint,—,#4A6FA5
-56,Lincoln,0,0.0,0.0,pdf,direct_live_endpoint,—,#4A6FA5
-57,Houston,0,0.0,0.0,incident_csv,live_delayed_modeled,NOT MATCHING,#4A6FA5
+56,Houston,0,0.0,0.0,incident_csv,live_delayed_modeled,NOT MATCHING,#4A6FA5
+57,Lincoln,0,0.0,0.0,pdf,direct_live_endpoint,—,#4A6FA5
 N/A,Phoenix,N/A,N/A,N/A,NOT_WIRED,NOT_WIRED,NOT_WIRED,N/A
 N/A,San Jose,N/A,N/A,N/A,NOT_WIRED,NOT_WIRED,NOT_WIRED,N/A
 N/A,Oklahoma City,N/A,N/A,N/A,NOT_WIRED,NOT_WIRED,NOT_WIRED,N/A
