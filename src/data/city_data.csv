@@ -30,7 +30,7 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 29,Virginia Beach,31,6.83,50.0,arcgis,direct_live_endpoint,—,#6191B2
 30,Jacksonville,62,6.09,48.21,arcgis,direct_live_endpoint,—,#6191B2
 31,Denver,43,5.81,46.43,arcgis,direct_live_endpoint,—,#6191B2
-32,Nashville,38,5.27,44.64,arcgis,direct_live_endpoint,—,#6191B2
+32,Nashville,39,5.41,44.64,arcgis,direct_live_endpoint,—,#6191B2
 33,Orlando,17,5.09,42.86,arcgis,direct_live_endpoint,—,#6191B2
 34,Portland,30,4.72,41.07,incident_csv,live_delayed_modeled,as_of 2026-11-29,#6191B2
 35,San Antonio,72,4.65,39.29,ckan_sql,direct_live_endpoint,—,#4A6FA5
