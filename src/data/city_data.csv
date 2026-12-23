@@ -34,7 +34,7 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 33,Orlando,17,5.09,42.86,arcgis,direct_live_endpoint,—,#6191B2
 34,Portland,30,4.72,41.07,incident_csv,live_delayed_modeled,as_of 2026-11-29,#6191B2
 35,San Antonio,72,4.65,39.29,ckan_sql,direct_live_endpoint,—,#4A6FA5
-36,San Francisco,37,4.48,37.5,socrata,direct_live_endpoint,—,#4A6FA5
+36,San Francisco,38,4.6,37.5,socrata,direct_live_endpoint,—,#4A6FA5
 37,Sacramento,24,4.47,35.71,arcgis,direct_live_endpoint,—,#4A6FA5
 38,Dallas,50,3.76,33.93,socrata,direct_live_endpoint,—,#4A6FA5
 39,Fort Worth,38,3.7,32.14,arcgis,direct_live_endpoint,—,#4A6FA5
