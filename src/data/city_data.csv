@@ -4,7 +4,7 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 3,Kansas City,163,31.27,96.43,socrata,direct_live_endpoint,—,#C0E4D8
 4,Cleveland,95,26.13,94.64,arcgis,direct_live_endpoint,—,#C0E4D8
 5,Memphis,143,23.46,92.86,arcgis,direct_live_endpoint,—,#C0E4D8
-6,Detroit,140,21.57,91.07,arcgis,direct_live_endpoint,—,#C0E4D8
+6,Detroit,142,21.88,91.07,arcgis,direct_live_endpoint,—,#C0E4D8
 7,Baltimore,119,20.88,89.29,arcgis,direct_live_endpoint,—,#A8D8D1
 8,New Orleans,69,19.05,87.5,socrata,direct_live_endpoint,—,#A8D8D1
 9,Atlanta,90,17.01,85.71,arcgis,direct_live_endpoint,—,#A8D8D1
@@ -42,10 +42,10 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 41,Boston,24,3.57,28.57,ckan_sql,direct_live_endpoint,—,#4A6FA5
 42,Austin,35,3.49,26.79,socrata,direct_live_endpoint,—,#4A6FA5
 43,New York City,275,3.2,25.0,pdf,direct_live_endpoint,—,#4A6FA5
-44,San Diego,44,3.13,23.21,incident_csv,direct_live_endpoint,—,#4A6FA5
-45,Riverside,10,3.1,21.43,arcgis,direct_live_endpoint,—,#4A6FA5
-46,Omaha,15,3.07,19.64,arcgis,direct_live_endpoint,—,#4A6FA5
-47,Raleigh,15,2.96,17.86,arcgis,direct_live_endpoint,—,#4A6FA5
+44,Raleigh,16,3.16,23.21,arcgis,direct_live_endpoint,—,#4A6FA5
+45,San Diego,44,3.13,21.43,incident_csv,direct_live_endpoint,—,#4A6FA5
+46,Riverside,10,3.1,19.64,arcgis,direct_live_endpoint,—,#4A6FA5
+47,Omaha,15,3.07,17.86,arcgis,direct_live_endpoint,—,#4A6FA5
 48,Seattle,23,2.93,16.07,socrata,direct_live_endpoint,—,#4A6FA5
 49,Newark,9,2.78,14.29,tableau_csv,direct_live_endpoint,—,#4A6FA5
 50,Salt Lake City,5,2.29,12.5,arcgis,direct_live_endpoint,—,#4A6FA5
