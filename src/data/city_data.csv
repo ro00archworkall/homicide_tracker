@@ -12,7 +12,7 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 11,Chicago,411,15.05,82.14,socrata,direct_live_endpoint,—,#A8D8D1
 12,Las Vegas,96,14.12,80.36,arcgis,direct_live_endpoint,—,#A8D8D1
 13,Washington DC,91,13.12,78.57,arcgis,direct_live_endpoint,—,#90CACC
-14,Toledo,32,12.15,76.79,html_count,direct_live_endpoint,—,#90CACC
+14,Toledo,33,12.53,76.79,html_count,direct_live_endpoint,—,#90CACC
 15,Louisville,76,11.84,75.0,arcgis,direct_live_endpoint,—,#90CACC
 16,Little Rock,23,11.25,73.21,scraped_event_count,scraped,SCRAPED,#90CACC
 17,Philadelphia,171,10.86,71.43,carto,direct_live_endpoint,—,#90CACC
