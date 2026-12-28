@@ -9,7 +9,7 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 8,New Orleans,69,19.05,87.5,socrata,direct_live_endpoint,—,#A8D8D1
 9,Atlanta,90,17.01,85.71,arcgis,direct_live_endpoint,—,#A8D8D1
 10,Norfolk,36,15.58,83.93,socrata,direct_live_endpoint,—,#A8D8D1
-11,Chicago,415,15.19,82.14,socrata,direct_live_endpoint,—,#A8D8D1
+11,Chicago,417,15.27,82.14,socrata,direct_live_endpoint,—,#A8D8D1
 12,Las Vegas,96,14.12,80.36,arcgis,direct_live_endpoint,—,#A8D8D1
 13,Washington DC,92,13.26,78.57,arcgis,direct_live_endpoint,—,#90CACC
 14,Toledo,33,12.53,76.79,html_count,direct_live_endpoint,—,#90CACC
