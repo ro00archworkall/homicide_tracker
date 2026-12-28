@@ -4,30 +4,30 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 3,Kansas City,163,31.27,96.43,socrata,direct_live_endpoint,—,#C0E4D8
 4,Cleveland,96,26.4,94.64,arcgis,direct_live_endpoint,—,#C0E4D8
 5,Memphis,145,23.78,92.86,arcgis,direct_live_endpoint,—,#C0E4D8
-6,Detroit,142,21.88,91.07,arcgis,direct_live_endpoint,—,#C0E4D8
-7,Baltimore,119,20.88,89.29,arcgis,direct_live_endpoint,—,#A8D8D1
-8,New Orleans,69,19.05,87.5,socrata,direct_live_endpoint,—,#A8D8D1
-9,Atlanta,90,17.01,85.71,arcgis,direct_live_endpoint,—,#A8D8D1
-10,Norfolk,36,15.58,83.93,socrata,direct_live_endpoint,—,#A8D8D1
-11,Chicago,415,15.19,82.14,socrata,direct_live_endpoint,—,#A8D8D1
-12,Las Vegas,96,14.12,80.36,arcgis,direct_live_endpoint,—,#A8D8D1
-13,Washington DC,92,13.26,78.57,arcgis,direct_live_endpoint,—,#90CACC
-14,Toledo,33,12.53,76.79,html_count,direct_live_endpoint,—,#90CACC
-15,Louisville,78,12.15,75.0,arcgis,direct_live_endpoint,—,#90CACC
-16,Little Rock,23,11.25,73.21,scraped_event_count,scraped,SCRAPED,#90CACC
-17,Philadelphia,171,10.86,71.43,carto,direct_live_endpoint,—,#90CACC
-18,Indianapolis,97,10.76,69.64,arcgis,direct_live_endpoint,—,#78B0BF
-19,Albuquerque,55,9.88,67.86,html_regex,direct_live_endpoint,—,#78B0BF
-20,Richmond,23,9.69,66.07,html_count,direct_live_endpoint,—,#78B0BF
-21,Colorado Springs,46,9.3,64.29,socrata,direct_live_endpoint,—,#78B0BF
-22,Minneapolis,39,9.06,62.5,arcgis,direct_live_endpoint,—,#78B0BF
-23,Columbus,83,8.84,60.71,html_count,direct_live_endpoint,—,#78B0BF
-24,Pittsburgh,27,8.78,58.93,ckan_sql,direct_live_endpoint,—,#6191B2
-25,Oakland,38,8.62,57.14,socrata,direct_live_endpoint,—,#6191B2
-26,Charlotte,82,8.5,55.36,arcgis,direct_live_endpoint,—,#6191B2
-27,Tallahassee,17,8.3,53.57,arcgis,direct_live_endpoint,CAD_TOPS,#6191B2
-28,Los Angeles,312,8.06,51.79,socrata,live_delayed_modeled,NOT MATCHING | as_of 2026-12-02,#6191B2
-29,Virginia Beach,31,6.83,50.0,arcgis,direct_live_endpoint,—,#6191B2
+6,Baltimore,119,20.88,91.07,arcgis,direct_live_endpoint,—,#C0E4D8
+7,New Orleans,69,19.05,89.29,socrata,direct_live_endpoint,—,#A8D8D1
+8,Atlanta,90,17.01,87.5,arcgis,direct_live_endpoint,—,#A8D8D1
+9,Norfolk,36,15.58,85.71,socrata,direct_live_endpoint,—,#A8D8D1
+10,Chicago,415,15.19,83.93,socrata,direct_live_endpoint,—,#A8D8D1
+11,Las Vegas,96,14.12,82.14,arcgis,direct_live_endpoint,—,#A8D8D1
+12,Washington DC,92,13.26,80.36,arcgis,direct_live_endpoint,—,#A8D8D1
+13,Toledo,33,12.53,78.57,html_count,direct_live_endpoint,—,#90CACC
+14,Louisville,78,12.15,76.79,arcgis,direct_live_endpoint,—,#90CACC
+15,Little Rock,23,11.25,75.0,scraped_event_count,scraped,SCRAPED,#90CACC
+16,Philadelphia,171,10.86,73.21,carto,direct_live_endpoint,—,#90CACC
+17,Indianapolis,97,10.76,71.43,arcgis,direct_live_endpoint,—,#90CACC
+18,Albuquerque,55,9.88,69.64,html_regex,direct_live_endpoint,—,#78B0BF
+19,Richmond,23,9.69,67.86,html_count,direct_live_endpoint,—,#78B0BF
+20,Colorado Springs,46,9.3,66.07,socrata,direct_live_endpoint,—,#78B0BF
+21,Minneapolis,39,9.06,64.29,arcgis,direct_live_endpoint,—,#78B0BF
+22,Columbus,83,8.84,62.5,html_count,direct_live_endpoint,—,#78B0BF
+23,Pittsburgh,27,8.78,60.71,ckan_sql,direct_live_endpoint,—,#78B0BF
+24,Oakland,38,8.62,58.93,socrata,direct_live_endpoint,—,#6191B2
+25,Charlotte,82,8.5,57.14,arcgis,direct_live_endpoint,—,#6191B2
+26,Tallahassee,17,8.3,55.36,arcgis,direct_live_endpoint,CAD_TOPS,#6191B2
+27,Los Angeles,312,8.06,53.57,socrata,live_delayed_modeled,NOT MATCHING | as_of 2026-12-02,#6191B2
+28,Virginia Beach,31,6.83,51.79,arcgis,direct_live_endpoint,—,#6191B2
+29,Detroit,44,6.78,50.0,arcgis,direct_live_endpoint,—,#6191B2
 30,Jacksonville,65,6.39,48.21,arcgis,direct_live_endpoint,—,#6191B2
 31,Denver,43,5.81,46.43,arcgis,direct_live_endpoint,—,#6191B2
 32,Nashville,39,5.41,44.64,arcgis,direct_live_endpoint,—,#6191B2
@@ -54,8 +54,8 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 53,St. Paul,2,0.65,7.14,arcgis,direct_live_endpoint,—,#4A6FA5
 54,Tampa,1,0.24,5.36,arcgis,direct_live_endpoint,—,#4A6FA5
 55,Greensboro,0,0.0,0.0,arcgis,direct_live_endpoint,—,#4A6FA5
-56,Houston,0,0.0,0.0,incident_csv,live_delayed_modeled,NOT MATCHING,#4A6FA5
-57,Lincoln,0,0.0,0.0,pdf,direct_live_endpoint,—,#4A6FA5
+56,Lincoln,0,0.0,0.0,pdf,direct_live_endpoint,—,#4A6FA5
+57,Houston,0,0.0,0.0,incident_csv,live_delayed_modeled,NOT MATCHING,#4A6FA5
 N/A,Phoenix,N/A,N/A,N/A,NOT_WIRED,NOT_WIRED,NOT_WIRED,N/A
 N/A,San Jose,N/A,N/A,N/A,NOT_WIRED,NOT_WIRED,NOT_WIRED,N/A
 N/A,Oklahoma City,N/A,N/A,N/A,NOT_WIRED,NOT_WIRED,NOT_WIRED,N/A
