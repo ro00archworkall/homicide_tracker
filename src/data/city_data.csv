@@ -20,7 +20,7 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 19,Albuquerque,55,9.88,67.86,html_regex,direct_live_endpoint,—,#78B0BF
 20,Richmond,23,9.69,66.07,html_count,direct_live_endpoint,—,#78B0BF
 21,Colorado Springs,47,9.5,64.29,socrata,direct_live_endpoint,—,#78B0BF
-22,Columbus,85,9.06,60.71,html_count,direct_live_endpoint,—,#78B0BF
+22,Columbus,86,9.16,62.5,html_count,direct_live_endpoint,—,#78B0BF
 23,Minneapolis,39,9.06,60.71,arcgis,direct_live_endpoint,—,#78B0BF
 24,Oakland,39,8.85,58.93,socrata,direct_live_endpoint,—,#6191B2
 25,Pittsburgh,27,8.78,55.36,ckan_sql,direct_live_endpoint,—,#6191B2
@@ -36,8 +36,8 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 35,Sacramento,25,4.66,39.29,arcgis,direct_live_endpoint,—,#4A6FA5
 36,San Antonio,72,4.65,37.5,ckan_sql,direct_live_endpoint,—,#4A6FA5
 37,San Francisco,38,4.6,35.71,socrata,direct_live_endpoint,—,#4A6FA5
-38,Fort Worth,39,3.79,33.93,arcgis,direct_live_endpoint,—,#4A6FA5
-39,Dallas,50,3.76,32.14,socrata,direct_live_endpoint,—,#4A6FA5
+38,Dallas,51,3.84,33.93,socrata,direct_live_endpoint,—,#4A6FA5
+39,Fort Worth,39,3.79,32.14,arcgis,direct_live_endpoint,—,#4A6FA5
 40,Buffalo,10,3.64,30.36,socrata,direct_live_endpoint,—,#4A6FA5
 41,Boston,24,3.57,28.57,ckan_sql,direct_live_endpoint,—,#4A6FA5
 42,Austin,33,3.29,26.79,socrata,direct_live_endpoint,—,#4A6FA5
