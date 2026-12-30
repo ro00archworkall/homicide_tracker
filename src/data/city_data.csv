@@ -15,7 +15,7 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 14,Toledo,33,12.53,76.79,html_count,direct_live_endpoint,—,#90CACC
 15,Louisville,78,12.15,75.0,arcgis,direct_live_endpoint,—,#90CACC
 16,Little Rock,23,11.25,73.21,scraped_event_count,scraped,SCRAPED,#90CACC
-17,Philadelphia,171,10.86,71.43,carto,direct_live_endpoint,—,#90CACC
+17,Philadelphia,177,11.24,71.43,carto,direct_live_endpoint,—,#90CACC
 18,Indianapolis,97,10.76,69.64,arcgis,direct_live_endpoint,—,#78B0BF
 19,Albuquerque,55,9.88,67.86,html_regex,direct_live_endpoint,—,#78B0BF
 20,Richmond,23,9.69,66.07,html_count,direct_live_endpoint,—,#78B0BF
@@ -23,8 +23,8 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 22,Columbus,86,9.16,62.5,html_count,direct_live_endpoint,—,#78B0BF
 23,Minneapolis,39,9.06,60.71,arcgis,direct_live_endpoint,—,#78B0BF
 24,Oakland,39,8.85,58.93,socrata,direct_live_endpoint,—,#6191B2
-25,Pittsburgh,27,8.78,55.36,ckan_sql,direct_live_endpoint,—,#6191B2
-26,Tallahassee,18,8.78,55.36,arcgis,direct_live_endpoint,CAD_TOPS,#6191B2
+25,Tallahassee,18,8.78,55.36,arcgis,direct_live_endpoint,CAD_TOPS,#6191B2
+26,Pittsburgh,27,8.78,55.36,ckan_sql,direct_live_endpoint,—,#6191B2
 27,Charlotte,82,8.5,53.57,arcgis,direct_live_endpoint,—,#6191B2
 28,Los Angeles,314,8.12,51.79,socrata,live_delayed_modeled,NOT MATCHING | as_of 2026-12-02,#6191B2
 29,Virginia Beach,31,6.83,50.0,arcgis,direct_live_endpoint,—,#6191B2
