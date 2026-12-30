@@ -20,8 +20,8 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 19,Albuquerque,55,9.88,67.86,html_regex,direct_live_endpoint,—,#78B0BF
 20,Richmond,23,9.69,66.07,html_count,direct_live_endpoint,—,#78B0BF
 21,Colorado Springs,47,9.5,64.29,socrata,direct_live_endpoint,—,#78B0BF
-22,Minneapolis,39,9.06,60.71,arcgis,direct_live_endpoint,—,#78B0BF
-23,Columbus,85,9.06,60.71,html_count,direct_live_endpoint,—,#78B0BF
+22,Columbus,85,9.06,60.71,html_count,direct_live_endpoint,—,#78B0BF
+23,Minneapolis,39,9.06,60.71,arcgis,direct_live_endpoint,—,#78B0BF
 24,Oakland,39,8.85,58.93,socrata,direct_live_endpoint,—,#6191B2
 25,Pittsburgh,27,8.78,55.36,ckan_sql,direct_live_endpoint,—,#6191B2
 26,Tallahassee,18,8.78,55.36,arcgis,direct_live_endpoint,CAD_TOPS,#6191B2
