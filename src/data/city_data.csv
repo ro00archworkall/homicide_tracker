@@ -18,8 +18,8 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 17,Philadelphia,177,11.24,71.43,carto,direct_live_endpoint,—,#90CACC
 18,Indianapolis,97,10.76,69.64,arcgis,direct_live_endpoint,—,#78B0BF
 19,Albuquerque,55,9.88,67.86,html_regex,direct_live_endpoint,—,#78B0BF
-20,Richmond,23,9.69,66.07,html_count,direct_live_endpoint,—,#78B0BF
-21,Colorado Springs,47,9.5,64.29,socrata,direct_live_endpoint,—,#78B0BF
+20,Colorado Springs,48,9.7,66.07,socrata,direct_live_endpoint,—,#78B0BF
+21,Richmond,23,9.69,64.29,html_count,direct_live_endpoint,—,#78B0BF
 22,Columbus,86,9.16,62.5,html_count,direct_live_endpoint,—,#78B0BF
 23,Minneapolis,39,9.06,60.71,arcgis,direct_live_endpoint,—,#78B0BF
 24,Oakland,39,8.85,58.93,socrata,direct_live_endpoint,—,#6191B2
@@ -46,7 +46,7 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 45,San Diego,44,3.13,21.43,incident_csv,direct_live_endpoint,—,#4A6FA5
 46,Riverside,10,3.1,19.64,arcgis,direct_live_endpoint,—,#4A6FA5
 47,Omaha,15,3.07,17.86,arcgis,direct_live_endpoint,—,#4A6FA5
-48,Seattle,23,2.93,16.07,socrata,direct_live_endpoint,—,#4A6FA5
+48,Seattle,24,3.06,16.07,socrata,direct_live_endpoint,—,#4A6FA5
 49,Newark,9,2.78,14.29,tableau_csv,direct_live_endpoint,—,#4A6FA5
 50,Salt Lake City,5,2.29,12.5,arcgis,direct_live_endpoint,—,#4A6FA5
 51,Honolulu,5,1.46,10.71,socrata,direct_live_endpoint,—,#4A6FA5
@@ -54,8 +54,8 @@ rank,city,homicides,rate_per_100k,rate_percentile,data_source,model,flag,color
 53,St. Paul,2,0.65,7.14,arcgis,direct_live_endpoint,—,#4A6FA5
 54,Tampa,1,0.24,5.36,arcgis,direct_live_endpoint,—,#4A6FA5
 55,Greensboro,0,0.0,0.0,arcgis,direct_live_endpoint,—,#4A6FA5
-56,Houston,0,0.0,0.0,incident_csv,live_delayed_modeled,NOT MATCHING,#4A6FA5
-57,Lincoln,0,0.0,0.0,pdf,direct_live_endpoint,—,#4A6FA5
+56,Lincoln,0,0.0,0.0,pdf,direct_live_endpoint,—,#4A6FA5
+57,Houston,0,0.0,0.0,incident_csv,live_delayed_modeled,NOT MATCHING,#4A6FA5
 N/A,Phoenix,N/A,N/A,N/A,NOT_WIRED,NOT_WIRED,NOT_WIRED,N/A
 N/A,San Jose,N/A,N/A,N/A,NOT_WIRED,NOT_WIRED,NOT_WIRED,N/A
 N/A,Oklahoma City,N/A,N/A,N/A,NOT_WIRED,NOT_WIRED,NOT_WIRED,N/A
